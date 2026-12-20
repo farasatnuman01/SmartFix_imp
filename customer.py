@@ -18,13 +18,10 @@ from groq_client import ask_groq
 
 CATEGORIES = [
     ("Cars", "🚗", "Vehicle inspection, servicing and repairs"),
-    ("Bikes", "🏍️", "Motorcycle and bike maintenance"),
+   # ("Bikes", "🏍️", "Motorcycle and bike maintenance"),
     ("Home appliances", "🏠", "Fridges, washing machines and more"),
     ("Plumbing", "🚰", "Leaks, taps, pipes and water systems"),
-    ("Electrical", "💡", "Household electrical troubleshooting"),
-    ("Electronics", "📱", "TVs, computers and other devices"),
-    ("Generators & pumps", "⚙️", "Power backup and water pumps"),
-    ("Air conditioning", "❄️", "AC servicing and cooling issues"),
+    
 ]
 CATEGORY_NAMES = [item[0] for item in CATEGORIES]
 
